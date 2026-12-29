@@ -15,7 +15,7 @@ const link = (n: number) => (n === 1 ? `${base}/` : `${base}/page/${n}/`);
   <ul class="posts">
     {posts.map((post) => (
       <li>
-        <a href={`${base}/posts/${post.id}/`}>{post.data.title}</a>
+        <a href={`${base}/${post.id}/`}>{post.data.title}</a>
         <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>
       </li>
     ))}
