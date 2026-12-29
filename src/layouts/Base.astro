@@ -46,6 +46,21 @@ const { title, description } = Astro.props;
       </div>
     </header>
     <main><slot /></main>
+    <footer class="star">
+      <p>Enjoyed reading?</p>
+      <a href="https://github.com/suryanox/craft">★ Star on GitHub <span id="stars" hidden></span></a>
+    </footer>
+    <script is:inline>
+      fetch("https://api.github.com/repos/suryanox/craft")
+        .then((response) => (response.ok ? response.json() : null))
+        .then((repo) => {
+          if (!repo) return;
+          const stars = document.getElementById("stars");
+          stars.textContent = repo.stargazers_count;
+          stars.hidden = false;
+        })
+        .catch(() => {});
+    </script>
     <script is:inline>
       document.getElementById("theme").addEventListener("click", () => {
         const root = document.documentElement;
