@@ -1,6 +1,8 @@
 # craft
 
-Building things, breaking them, and writing down what I learned.
+My personal writings: thoughts, notes and learnings from experiments.
+
+Read them at [suryanox.github.io/craft](https://suryanox.github.io/craft/).
 
 ## Run locally
 
@@ -13,10 +15,10 @@ yarn dev
 
 Add a Markdown file to `src/content/posts/` with `title`, `description` and `date`. Set `draft: true` to keep it off the site.
 
-Images: put the file in `src/content/posts/images/` and write `![What it shows](./images/name.png)`.
+Images and GIFs: put them in `public/media/` and use `/craft/media/name.gif`.
 
-Code: wrap it in triple backticks with the language name, such as `rust` or `python`.
+Code: wrap it in triple backticks with the language name.
 
-## Deploy
+## Publish
 
-Set Settings → Pages → Source to GitHub Actions, then push to `main`.
+Push to `main`. CI type-checks, builds and deploys to GitHub Pages.
