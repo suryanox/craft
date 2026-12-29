@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#f7f9fb, #101a2b);
+  --ink: light-dark(#142033, #dfe7f2);
+  --accent: light-dark(#1f4fbf, #8fb4ff);
+}
+
+body {
+  margin: 0 auto;
+  max-width: 68ch;
+  padding: 2rem 1.25rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.125rem/1.7 "Iowan Old Style", Palatino, Georgia, serif;
+}
+
+header {
+  margin-bottom: 4rem;
+  font-weight: 700;
+}
+
+h1 {
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+a {
+  color: var(--accent);
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+pre {
+  overflow-x: auto;
+  padding: 1rem;
+}
