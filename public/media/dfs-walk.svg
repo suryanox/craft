@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" font-family="ui-monospace,Menlo,monospace" font-size="14" fill="#111318"><style>
+rect.n{fill:#fff;stroke:#b85f22;animation:12s step-end infinite}
+@keyframes k0{0%{fill:#f3b98f}5.5%,100%{fill:#fbe6d6}}
+@keyframes k1{0%{fill:#fff}5.5%{fill:#f3b98f}11%,100%{fill:#fbe6d6}}
+@keyframes k2{0%{fill:#fff}11%{fill:#f3b98f}16.5%,100%{fill:#fbe6d6}}
+@keyframes k3{0%{fill:#fff}16.5%{fill:#f3b98f}22%,100%{fill:#fbe6d6}}
+@keyframes k4{0%{fill:#fff}22%{fill:#f3b98f}27.5%,100%{fill:#fbe6d6}}
+@keyframes k5{0%{fill:#fff}27.5%{fill:#f3b98f}33%,100%{fill:#fbe6d6}}
+@keyframes k6{0%{fill:#fff}33%{fill:#f3b98f}38.5%,100%{fill:#fbe6d6}}
+@keyframes k7{0%{fill:#fff}38.5%{fill:#f3b98f}44%,100%{fill:#fbe6d6}}
+@keyframes k8{0%{fill:#fff}44%{fill:#f3b98f}49.5%,100%{fill:#fbe6d6}}
+@keyframes k9{0%{fill:#fff}49.5%{fill:#f3b98f}55%,100%{fill:#fbe6d6}}
+@keyframes k10{0%{fill:#fff}55%{fill:#f3b98f}60.5%,100%{fill:#fbe6d6}}
+@keyframes k11{0%{fill:#fff}60.5%{fill:#f3b98f}66%,100%{fill:#fbe6d6}}
+@keyframes k12{0%{fill:#fff}66%{fill:#f3b98f}71.5%,100%{fill:#fbe6d6}}
+@keyframes k13{0%{fill:#fff}71.5%{fill:#f3b98f}77%,100%{fill:#fbe6d6}}
+@keyframes k14{0%{fill:#fff}77%{fill:#f3b98f}82.5%,100%{fill:#fbe6d6}}
+@keyframes k15{0%{fill:#fff}82.5%{fill:#f3b98f}88%,100%{fill:#fbe6d6}}
+@media (prefers-reduced-motion:reduce){rect.n{animation:none}}
+</style><rect width="640" height="460" rx="10" fill="#fff" stroke="#e6e7ea"/><text x="16" y="30" font-weight="600">Depth first: one branch at a time</text>
+<path fill="none" stroke="#c9cbd1" stroke-width="1.5" d="M86 230H103V110H120M103 230V210H120M103 230V350H120M210 110H230V70H250M230 110H250M230 110V150H250M210 210H230V190H250M230 210V230H250M210 350H230V270H250M230 310H250M230 350H250M230 390H250M230 350V430H250M420 150H460M420 230H460"/>
+<g rx="6">
+<rect class="n" style="animation-name:k0" x="16" y="216" width="70" height="28" rx="6"/><text x="28" y="235">paths</text>
+<rect class="n" style="animation-name:k1" x="120" y="96" width="90" height="28" rx="6"/><text x="132" y="115">/pet</text>
+<rect class="n" style="animation-name:k2" x="250" y="56" width="170" height="28" rx="6"/><text x="262" y="75">/findByStatus</text>
+<rect class="n" style="animation-name:k3" x="250" y="96" width="170" height="28" rx="6"/><text x="262" y="115">/findByTags</text>
+<rect class="n" style="animation-name:k4" x="250" y="136" width="170" height="28" rx="6"/><text x="262" y="155">/{petId}</text>
+<rect class="n" style="animation-name:k5" x="460" y="136" width="164" height="28" rx="6"/><text x="472" y="155">/uploadImage</text>
+<rect class="n" style="animation-name:k6" x="120" y="196" width="90" height="28" rx="6"/><text x="132" y="215">/store</text>
+<rect class="n" style="animation-name:k7" x="250" y="176" width="170" height="28" rx="6"/><text x="262" y="195">/inventory</text>
+<rect class="n" style="animation-name:k8" x="250" y="216" width="170" height="28" rx="6"/><text x="262" y="235">/order</text>
+<rect class="n" style="animation-name:k9" x="460" y="216" width="164" height="28" rx="6"/><text x="472" y="235">/{orderId}</text>
+<rect class="n" style="animation-name:k10" x="120" y="336" width="90" height="28" rx="6"/><text x="132" y="355">/user</text>
+<rect class="n" style="animation-name:k11" x="250" y="256" width="170" height="28" rx="6"/><text x="262" y="275">/createWithArray</text>
+<rect class="n" style="animation-name:k12" x="250" y="296" width="170" height="28" rx="6"/><text x="262" y="315">/createWithList</text>
+<rect class="n" style="animation-name:k13" x="250" y="336" width="170" height="28" rx="6"/><text x="262" y="355">/login</text>
+<rect class="n" style="animation-name:k14" x="250" y="376" width="170" height="28" rx="6"/><text x="262" y="395">/logout</text>
+<rect class="n" style="animation-name:k15" x="250" y="416" width="170" height="28" rx="6"/><text x="262" y="435">/{username}</text>
+</g></svg>
