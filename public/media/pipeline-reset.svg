@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 250" width="700" height="250" font-family="ui-monospace,Menlo,monospace" font-size="14" fill="#111318"><rect width="700" height="250" rx="10" fill="#fff" stroke="#e6e7ea"/><text x="20" y="30" font-weight="600">What Reset does</text><g font-weight="600" fill="#5f6470" font-size="13"><text x="20" y="68">processor</text><text x="180" y="68">Reset clears</text><text x="500" y="68">stays</text></g><path d="M20 82H680M20 134H680M20 186H680" stroke="#e6e7ea"/>
+<g font-weight="600"><text x="20" y="113">File</text><text x="20" y="165">Database</text><text x="20" y="217">Email</text></g>
+<g fill="#b3261e"><text x="180" y="113">cursor, back to the start</text><text x="180" y="165">locks</text><text x="180" y="217">last message details</text></g>
+<g fill="#1f7a4d"><text x="500" y="113">initialized</text><text x="500" y="165">initialized</text><text x="500" y="217">initialized</text></g></svg>

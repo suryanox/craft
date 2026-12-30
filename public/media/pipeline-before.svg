@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 180" width="700" height="180" font-family="ui-monospace,Menlo,monospace" font-size="14" fill="#111318"><style>
+rect.s{fill:#fff;stroke:#b85f22;stroke-width:2;animation:6s step-end infinite}
+@keyframes a{0%{fill:#f3b98f}20%,100%{fill:#fbe6d6}}
+@keyframes b{0%{fill:#fff}20%{fill:#f3b98f}60%,100%{fill:#fbe6d6}}
+@keyframes c{0%{fill:#fff}60%{fill:#f3b98f}80%,100%{fill:#fbe6d6}}
+@keyframes d{0%{fill:#fff}80%{fill:#f3b98f}}
+@media (prefers-reduced-motion:reduce){rect.s{animation:none}}
+</style><rect width="700" height="180" rx="10" fill="#fff" stroke="#e6e7ea"/><text x="20" y="30" font-weight="600">Before: every request, from scratch</text>
+<rect class="s" style="animation-name:a" x="20" y="60" width="112" height="52" rx="8"/><rect class="s" style="animation-name:b" x="142" y="60" width="252" height="52" rx="8"/><rect class="s" style="animation-name:c" x="404" y="60" width="126" height="52" rx="8"/><rect class="s" style="animation-name:d" x="540" y="60" width="140" height="52" rx="8"/>
+<g text-anchor="middle"><text x="76" y="91">build</text><text x="268" y="91">initialize processors</text><text x="467" y="91">process</text><text x="610" y="91">throw away</text></g>
+<path d="M20 126V136H680V126" fill="none" stroke="#c9cbd1" stroke-width="1.5"/><text x="350" y="160" text-anchor="middle" fill="#5f6470">2 to 5 seconds, up to 10 for complex flows</text></svg>

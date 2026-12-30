@@ -15,7 +15,7 @@ The feature is already there. It just isn't ready for production, and it's easy 
 
 <figure>
 <img src="/craft/media/dfs-before.svg" alt="A flat list of the 20 Petstore operations">
-<figcaption>Roughly what you get, redrawn with the Petstore example.</figcaption>
+<figcaption>Every operation on its own line.</figcaption>
 </figure>
 
 It just isn't very user friendly either.
