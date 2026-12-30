@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 326" width="700" height="326" font-family="ui-monospace,Menlo,monospace" font-size="14" fill="#111318"><style>
+rect.s{fill:#fff;stroke:#b85f22;stroke-width:2;animation:10s step-end infinite}
+@keyframes a{0%{fill:#f3b98f}14%,100%{fill:#fbe6d6}}
+@keyframes b{0%{fill:#fff}14%{fill:#f3b98f}28%,56%{fill:#fbe6d6}56%{fill:#f3b98f}70%,100%{fill:#fbe6d6}}
+@keyframes c{0%{fill:#fff}28%{fill:#f3b98f}42%,70%{fill:#fbe6d6}70%{fill:#f3b98f}84%,100%{fill:#fbe6d6}}
+@keyframes d{0%{fill:#fff}42%{fill:#f3b98f}56%,100%{fill:#fbe6d6}}
+@keyframes f{0%{fill:#fff}84%{fill:#f3b98f}100%{fill:#fff}}
+@media (prefers-reduced-motion:reduce){rect.s{animation:none}}
+</style><rect width="700" height="326" rx="10" fill="#fff" stroke="#e6e7ea"/><text x="20" y="30" font-weight="600">After: progressive caching</text>
+<rect x="20" y="54" width="660" height="162" rx="10" fill="none" stroke="#111318" stroke-dasharray="6 5"/><text x="36" y="76" fill="#5f6470" font-size="13">LRU cache  ·  key: GUID  ·  value: paused IReader</text>
+<rect class="s" style="animation-name:a" x="36" y="98" width="126" height="58" rx="8"/><rect class="s" style="animation-name:b" x="196" y="98" width="126" height="58" rx="8"/><rect class="s" style="animation-name:c" x="356" y="98" width="134" height="58" rx="8"/><rect class="s" style="animation-name:d" x="524" y="98" width="136" height="58" rx="8"/>
+<g text-anchor="middle" font-size="13"><text x="99" y="123" font-weight="600">1. query DB</text><text x="99" y="143" fill="#5f6470" font-size="12">open IReader</text><text x="259" y="123" font-weight="600">2. read limit</text><text x="259" y="143" fill="#5f6470" font-size="12">O(limit) rows</text><text x="423" y="123" font-weight="600">3. pause</text><text x="423" y="143" fill="#5f6470" font-size="12">save w/ GUID</text><text x="592" y="123" font-weight="600">4. respond</text><text x="592" y="143" fill="#5f6470" font-size="12">rows + Cursor</text></g>
+<g fill="none" stroke="#111318" stroke-width="1.5"><path d="M162 127H188M322 127H348M490 127H516"/></g><path d="M188 123l8 4-8 4zM348 123l8 4-8 4zM516 123l8 4-8 4z"/>
+<path d="M592 156V180H259V164" fill="none" stroke="#b85f22" stroke-width="1.5" stroke-dasharray="5 4"/><path fill="#b85f22" d="M255 164l4-8 4 8z"/>
+<text x="426" y="200" text-anchor="middle" fill="#b85f22" font-size="12">next request sends Cursor=GUID → resume reader</text>
+<path d="M160 216V273H296" fill="none" stroke="#111318" stroke-width="1.5"/><path d="M296 269l8 4-8 4z"/>
+<text x="148" y="252" text-anchor="end" fill="#5f6470" font-size="12">idle &gt; 8s</text>
+<rect class="s" style="animation-name:f" x="306" y="244" width="236" height="58" rx="8"/>
+<text x="424" y="269" text-anchor="middle" font-size="13" font-weight="600">DisposeUnwanted()</text><text x="424" y="289" text-anchor="middle" fill="#5f6470" font-size="12">every 8s, drop LRU reader</text></svg>

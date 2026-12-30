@@ -1,6 +1,5 @@
 import { getCollection } from "astro:content";
 
-export const PAGE_SIZE = 3;
 export const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 
 export async function getPosts() {

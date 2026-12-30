@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 302" width="700" height="302" font-family="ui-monospace,Menlo,monospace" font-size="14" fill="#111318"><rect width="700" height="302" rx="10" fill="#fff" stroke="#e6e7ea"/><text x="20" y="30" font-weight="600">Cache all rows vs. progressive caching</text>
+<g font-weight="600" fill="#5f6470" font-size="13"><text x="20" y="68">what changes</text><text x="210" y="68">cache all rows</text><text x="455" y="68">progressive cache</text></g>
+<path d="M20 82H680M20 126H680M20 170H680M20 214H680M20 258H680" stroke="#e6e7ea"/>
+<g font-weight="600" font-size="13"><text x="20" y="109">First request</text><text x="20" y="153">Memory</text><text x="20" y="197">Next page</text><text x="20" y="241">Cleanup</text><text x="20" y="285">Previous page</text></g>
+<g fill="#b3261e" font-size="13"><text x="210" y="109">reads all 2M rows</text><text x="210" y="153">2M - pageSize rows</text><text x="210" y="241">hard to invalidate</text></g>
+<g fill="#5f6470" font-size="13"><text x="210" y="197">slice from memory</text><text x="210" y="285">possible</text></g>
+<g fill="#1f7a4d" font-size="13"><text x="455" y="109">reads 1 page</text><text x="455" y="153">paused readers only</text><text x="455" y="197">O(limit) resume</text><text x="455" y="241">LRU + 8s timer</text></g>
+<text x="455" y="285" fill="#5f6470" font-size="13">forward only</text></svg>

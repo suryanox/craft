@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" width="700" height="260" font-family="ui-monospace,Menlo,monospace" font-size="14" fill="#111318"><rect width="700" height="260" rx="10" fill="#fff" stroke="#e6e7ea"/><text x="20" y="30" font-weight="600">Before: read everything, cache the rest</text>
+<rect x="20" y="64" width="150" height="72" rx="8" fill="#fff" stroke="#b85f22" stroke-width="2"/><text x="95" y="95" text-anchor="middle" font-weight="600">GET /Products</text><text x="95" y="118" text-anchor="middle" fill="#5f6470" font-size="12">pageSize = 100</text>
+<path d="M170 100H202" stroke="#111318" stroke-width="2"/><path d="M201 95l8 5-8 5z"/>
+<rect x="210" y="64" width="166" height="72" rx="8" fill="#fff" stroke="#111318" stroke-width="2"/><text x="293" y="95" text-anchor="middle" font-weight="600">Database</text><text x="293" y="118" text-anchor="middle" fill="#b3261e" font-size="12">2,000,000 matches</text>
+<path d="M376 100H408" stroke="#111318" stroke-width="2"/><path d="M407 95l8 5-8 5z"/>
+<rect x="416" y="54" width="264" height="92" rx="8" fill="#fbe6d6" stroke="#b3261e" stroke-width="2" stroke-dasharray="6 4"/><text x="548" y="84" text-anchor="middle" font-weight="600">Memory cache</text><text x="548" y="108" text-anchor="middle" fill="#b3261e" font-size="12">1,999,900 rows waiting</text><text x="548" y="129" text-anchor="middle" fill="#5f6470" font-size="12">when to invalidate?</text>
+<path d="M20 176H680" stroke="#e6e7ea"/>
+<g font-size="13" fill="#b3261e" text-anchor="middle"><text x="145" y="206">huge first response</text><text x="350" y="206">heavy memory bill</text><text x="555" y="206">stale data risk</text></g>
+<text x="350" y="236" text-anchor="middle" fill="#5f6470" font-size="13">all of that, just to send back the first 100 rows</text></svg>
