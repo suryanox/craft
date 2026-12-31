@@ -5,13 +5,17 @@ date: 2021-09-01
 draft: false
 ---
 
-It's the same ETL product I've been working on for a year now. In an earlier post on [process caching](/craft/process-caching-in-production/), we fixed slow `POST` and `PATCH` endpoints by keeping warmed-up pipelines in memory instead of rebuilding them on every call.
+I thought we were done with slow APIs.
 
-That solved the write side. Then a new assignment asks us to handle the other side: reading large datasets back out.
+In [the last post](/craft/process-caching-in-production/), we fixed our sluggish `POST` and `PATCH` endpoints by keeping warmed-up pipelines in memory. That takes care of sending data in. Then my next assignment arrives, and it's about getting data out.
 
-Customers want `GET` endpoints sitting directly on top of their data sources, starting with database tables. Think of an endpoint like `/Products`, with filter parameters such as `Price` and `Manufacturer`. Behind it sits a table with more than 5 million products, and vendors keep adding new ones every day.
+Customers want `GET` endpoints sitting directly on top of their data sources, starting with database tables. Picture `/Products`, with filters like `Price` and `Manufacturer`. Behind it is a table with more than 5 million products, and vendors keep adding new ones every day.
 
-You can't just send all of them back in one response. Returning thousands or millions of entries at once drains the network, the server, and whoever is calling the API. We need pagination, splitting the results into pages like a book.
+One filter can still match 2 million of them. The caller wants the first 100.
+
+So what do we do with the other 1,999,900?
+
+We can't send them all back in one response. That drains the network, the server and whoever is calling the API. We need pagination, splitting the results into pages like a book. The question is where the unread pages wait until someone asks for them.
 
 <strong>So what's the obvious approach?</strong>
 
