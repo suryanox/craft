@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none">
+  <rect width="1200" height="390" rx="20" fill="#F5F7F5"/>
+  <text x="40" y="48" fill="#202923" font-family="ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="700">Many channels, one safe entrance</text>
+  <g font-family="ui-sans-serif, system-ui, sans-serif">
+    <rect x="40" y="82" width="225" height="246" rx="15" fill="#FFF" stroke="#D7DED8" stroke-width="2"/>
+    <text x="62" y="114" fill="#647268" font-size="12" font-weight="700" letter-spacing="1">WEBHOOK SOURCES</text>
+    <rect x="62" y="132" width="181" height="28" rx="14" fill="#E6F2E8"/><text x="76" y="151" fill="#355D3E" font-size="13" font-weight="600">WhatsApp</text>
+    <rect x="62" y="166" width="181" height="28" rx="14" fill="#E8EDF8"/><text x="76" y="185" fill="#405982" font-size="13" font-weight="600">Viber</text>
+    <rect x="62" y="200" width="181" height="28" rx="14" fill="#E4F1F3"/><text x="76" y="219" fill="#35636A" font-size="13" font-weight="600">Telegram</text>
+    <rect x="62" y="234" width="181" height="28" rx="14" fill="#F1E9E5"/><text x="76" y="253" fill="#754A3B" font-size="13" font-weight="600">LINE · KakaoTalk</text>
+    <text x="62" y="300" fill="#797F78" font-size="12">batch events arrive</text>
+
+    <path d="M275 205h42" stroke="#8D9A8E" stroke-width="2" stroke-linecap="round"/><path d="m307 197 10 8-10 8" stroke="#8D9A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="330" y="82" width="225" height="246" rx="15" fill="#FFF" stroke="#D7DED8" stroke-width="2"/>
+    <text x="352" y="114" fill="#647268" font-size="12" font-weight="700" letter-spacing="1">EDGE CHECK</text>
+    <circle cx="442" cy="169" r="27" fill="#EAF2EB" stroke="#A9BDAA" stroke-width="2"/><path d="m430 169 8 8 17-19" stroke="#4C7855" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="352" y="225" fill="#29342B" font-size="15" font-weight="700">Validate identity</text>
+    <text x="352" y="250" fill="#657168" font-size="13">client + sender</text>
+    <text x="352" y="297" fill="#657168" font-size="12">build full message models</text>
+
+    <path d="M565 205h42" stroke="#8D9A8E" stroke-width="2" stroke-linecap="round"/><path d="m597 197 10 8-10 8" stroke="#8D9A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="620" y="82" width="225" height="246" rx="15" fill="#E8EFF4" stroke="#AABBC7" stroke-width="2"/>
+    <text x="642" y="114" fill="#526A7A" font-size="12" font-weight="700" letter-spacing="1">KAFKA</text>
+    <rect x="642" y="136" width="181" height="34" rx="7" fill="#FFF" stroke="#CFD9DF"/><rect x="642" y="178" width="181" height="34" rx="7" fill="#FFF" stroke="#CFD9DF"/><rect x="642" y="220" width="181" height="34" rx="7" fill="#FFF" stroke="#CFD9DF"/>
+    <text x="657" y="158" fill="#3D5564" font-size="13" font-weight="600">event 01</text><text x="657" y="200" fill="#3D5564" font-size="13" font-weight="600">event 02</text><text x="657" y="242" fill="#3D5564" font-size="13" font-weight="600">event 03 ...</text>
+    <text x="642" y="298" fill="#526A7A" font-size="12">waits until consumed</text>
+
+    <path d="M855 205h42" stroke="#8D9A8E" stroke-width="2" stroke-linecap="round"/><path d="m887 197 10 8-10 8" stroke="#8D9A8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="910" y="82" width="250" height="246" rx="15" fill="#FFF" stroke="#D7DED8" stroke-width="2"/>
+    <text x="932" y="114" fill="#647268" font-size="12" font-weight="700" letter-spacing="1">CORE SERVICE</text>
+    <circle cx="944" cy="157" r="5" fill="#63826A"/><text x="962" y="161" fill="#354239" font-size="13">Drop unsupported events</text>
+    <circle cx="944" cy="202" r="5" fill="#63826A"/><text x="962" y="206" fill="#354239" font-size="13">Route attachments</text>
+    <circle cx="944" cy="247" r="5" fill="#63826A"/><text x="962" y="251" fill="#354239" font-size="13">Forward text + button replies</text>
+    <text x="932" y="298" fill="#657168" font-size="12">consumer chooses the path</text>
+  </g>
+</svg>

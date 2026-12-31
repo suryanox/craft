@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" fill="none">
+  <rect width="900" height="390" rx="18" fill="#F7F5EF"/>
+  <text x="42" y="48" fill="#24231F" font-family="ui-sans-serif, system-ui, sans-serif" font-size="19" font-weight="700">CPU across OCR pods</text>
+  <text x="42" y="70" fill="#797468" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Illustrative trend · post-TTL values not recorded</text>
+  <path d="M95 105V300H850" stroke="#BEB9AD" stroke-width="2" stroke-linecap="round"/>
+  <path d="M95 121H850M95 202H850M95 283H850" stroke="#E3E0D8" stroke-width="1"/>
+  <text x="50" y="126" fill="#797468" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">100%</text>
+  <text x="58" y="207" fill="#797468" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">50%</text>
+  <text x="64" y="288" fill="#797468" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">0%</text>
+  <path d="M124 137 C220 134 275 137 360 135 S440 139 490 137 C520 142 528 188 566 223 S654 260 824 268" stroke="#B5523B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M124 140 C220 139 280 142 360 140 S440 141 490 140 C524 148 538 193 573 231 S659 266 824 273" stroke="#547B61" stroke-width="4" stroke-linecap="round"/>
+  <path d="M124 134 C220 132 279 135 360 133 S440 136 490 134 C518 143 526 181 562 218 S650 256 824 263" stroke="#55728D" stroke-width="4" stroke-linecap="round"/>
+  <path d="M490 96V302" stroke="#8F887A" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="454" y="82" width="72" height="26" rx="13" fill="#E8E3D8"/>
+  <text x="466" y="100" fill="#554F44" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">TTL added</text>
+  <rect x="116" y="150" width="78" height="26" rx="13" fill="#FFF" stroke="#E2DED5"/>
+  <text x="130" y="168" fill="#8B4B34" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">~90%</text>
+  <text x="124" y="327" fill="#797468" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Before</text>
+  <text x="485" y="327" fill="#797468" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Change</text>
+  <text x="784" y="327" fill="#797468" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">After</text>
+  <circle cx="182" cy="356" r="5" fill="#B5523B"/><text x="194" y="360" fill="#625E54" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Pod A</text>
+  <circle cx="267" cy="356" r="5" fill="#547B61"/><text x="279" y="360" fill="#625E54" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Pod B</text>
+  <circle cx="352" cy="356" r="5" fill="#55728D"/><text x="364" y="360" fill="#625E54" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Pod C</text>
+</svg>

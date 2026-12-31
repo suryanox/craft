@@ -16,6 +16,13 @@ That number didn't make sense. The service was barely getting used. So I started
 <figcaption>One rare request could leave its reader behind for the life of the pod.</figcaption>
 </figure>
 
+The saturation view showed the same story across the pods: CPU hovering around 90%, even though the request volume was low. After the TTL change, the lines dropped as idle readers expired. I didn't save exact post-change readings, so this chart shows the shape of the change rather than a measured before-and-after benchmark.
+
+<figure>
+<img src="/craft/media/ocr-cpu-trend.svg" alt="Illustrative line chart: CPU is near 90 percent across three pods before the TTL change, then falls after idle readers begin expiring">
+<figcaption>Across pods, the sustained CPU eased after idle readers could expire. The post-fix values are illustrative.</figcaption>
+</figure>
+
 The service uses EasyOCR. To avoid recreating its readers for every image, it keeps them in an in-memory cache. That part made sense. Creating a reader is expensive, so reusing one can save work.
 
 The problem was what happened after the request. The cache had no expiry. It held on to each reader forever, or at least until the pod went away.
