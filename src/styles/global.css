@@ -121,6 +121,9 @@ time {
 }
 
 .posts li {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
   padding: 1.25rem 0;
   border-bottom: 1px solid var(--line);
 }
@@ -130,12 +133,14 @@ time {
 }
 
 .posts a {
-  display: block;
+  flex: 1;
   font-weight: 600;
 }
 
 .posts time {
+  flex: 0 0 8.5rem;
   font-size: 0.875rem;
+  white-space: nowrap;
 }
 
 .back {

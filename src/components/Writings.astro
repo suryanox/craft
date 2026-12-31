@@ -11,8 +11,8 @@ const posts = await getPosts();
   <ul class="posts">
     {posts.map((post) => (
       <li>
-        <a href={`${base}/${post.id}/`}>{post.data.title}</a>
         <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>
+        <a href={`${base}/${post.id}/`}>{post.data.title}</a>
       </li>
     ))}
   </ul>
