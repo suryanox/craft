@@ -1,7 +1,7 @@
 ---
 title: Pagination with progressive caching
 description: A filtered GET query can match millions of rows, and caching them all falls apart fast. The fix is pausing the reader, not storing the table.
-date: 2024-09-01
+date: 2021-09-01
 draft: false
 ---
 
