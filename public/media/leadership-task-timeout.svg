@@ -10,7 +10,7 @@
 <path d="M424 113H486" stroke="#111318" stroke-width="2"/>
 <rect x="486" y="86" width="180" height="54" rx="8" fill="#fff" stroke="#1f7a4d" stroke-width="2"/>
 <text x="576" y="108" text-anchor="middle" font-weight="600">executor timeout</text>
-<text x="576" y="126" text-anchor="middle" fill="#1f7a4d">at 5 min, next task runs</text>
-<path d="M334 140V190H576V140" fill="none" stroke="#1f7a4d" stroke-width="2"/>
-<text x="350" y="220" fill="#1f7a4d">one stuck task no longer blocks the chain</text>
+<text x="576" y="126" text-anchor="middle" fill="#1f7a4d">next run can start</text>
+<path d="M576 140V190H334V140" fill="none" stroke="#1f7a4d" stroke-width="2"/>
+<text x="350" y="220" fill="#1f7a4d">the same task can run again</text>
 </svg>

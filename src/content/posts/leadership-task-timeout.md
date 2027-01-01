@@ -16,11 +16,11 @@ We have a similar service in our product. It is written in Kotlin, and the setup
 
 The leadership work includes changing a conversation's status based on inactivity, checking whether a customer is online, checking the aux status, rebalancing conversations, assigning conversations to agents and several other tasks.
 
-These tasks usually start and finish within a few seconds. In Kotlin, we run them sequentially, one after another. That is where the problem begins. If 1 task gets stuck, every task behind it has to wait.
+These tasks usually start and finish within a few seconds. They run in parallel with one another, but a task does not start another run of itself while its current run is still going. If Conversation Status Monitoring gets stuck, only its next run is held up. The other leadership tasks keep running.
 
 On a rainy day, the Conversation Status Monitoring task starts but never ends. It queries the database and calls another service to close cases from customer service conversations. The call to that service takes far too long. The job waits for the response and does nothing else. We have no timeout on either the client call or the task itself.
 
-After 10 minutes, the job is still waiting. We get an alert because the other tasks have not started. Normally, these tasks run within seconds of one another. I check the logs. The task-start entry is there, but there is no task-end entry. The task is stuck. Under normal conditions, it should finish in less than a minute.
+After 10 minutes, the job is still waiting. We get an alert because Conversation Status Monitoring has not finished. I check the logs. The task-start entry is there, but there is no task-end entry. The task is stuck. Under normal conditions, it should finish in less than a minute.
 
 <figure>
 <img src="/craft/media/leadership-task-stuck.svg" alt="A task starts, waits on a third-party service, and has no end entry after more than 10 minutes">
@@ -37,19 +37,19 @@ It sounds drastic, but leader election does exactly what it is supposed to do. T
 
 That is the mitigation. It gets the system moving again, but it does not fix the task.
 
-While the service runs under the new leader, I raise an MR to wrap the task executor in a timeout. We set the limit to 5 minutes. If the task is still waiting after that, the executor times it out and moves on to the next task.
+While the service runs under the new leader, I raise an MR to wrap the task executor in a timeout. We set the limit to 5 minutes. If the task is still waiting after that, the executor times out that run so the next scheduled run of Conversation Status Monitoring is not held up indefinitely.
 
 <figure>
 <img src="/craft/media/leadership-task-timeout.svg" alt="A five minute executor timeout lets the next scheduled task run">
 <figcaption>The timeout gives each task a boundary.</figcaption>
 </figure>
 
-In this case, timing out is completely acceptable. The task does not need to finish in that run. What it cannot do is block every leadership task behind it.
+In this case, timing out is completely acceptable. The task does not need to finish in that run. The timeout keeps one stuck run from holding up the next run of that same task forever.
 
 The incident leaves me with a simple rule for scheduled jobs. Always give them a timeout.
 
-A task can be correct in every other way and still cause trouble if it waits forever for a database query or a third-party service. If scheduled tasks run one after another, a stuck task does not only affect itself. It holds up everything that comes after it.
+A task can be correct in every other way and still cause trouble if it waits forever for a database query or a third-party service. Even when scheduled tasks run independently, a stuck run can prevent that particular task from running again.
 
-The timeout is 1 small change, but it gives the task executor a boundary. On a normal day, the task finishes quickly. On a bad day, the executor times it out after 5 minutes and gives the rest of the system a chance to carry on.
+The timeout is 1 small change, but it gives each run a boundary. On a normal day, the task finishes quickly. On a bad day, the executor times it out after 5 minutes so a later run of the same task can start.
 
 That is the part I remember from this incident. A scheduled task should never be allowed to wait forever.
