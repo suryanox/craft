@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 270" width="700" height="270" font-family="ui-monospace,Menlo,monospace" font-size="14" fill="#111318">
+<rect width="700" height="270" rx="10" fill="#fff" stroke="#e6e7ea"/>
+<text x="24" y="32" font-weight="600">With a 5 minute timeout</text>
+<rect x="28" y="86" width="150" height="54" rx="8" fill="#fff" stroke="#2b5fad" stroke-width="2"/>
+<text x="103" y="119" text-anchor="middle" font-weight="600">task starts</text>
+<path d="M178 113H244" stroke="#111318" stroke-width="2"/>
+<rect x="244" y="86" width="180" height="54" rx="8" fill="#fff" stroke="#2b5fad" stroke-width="2"/>
+<text x="334" y="110" text-anchor="middle" font-weight="600">third-party call</text>
+<text x="334" y="128" text-anchor="middle" fill="#5f6470">waiting</text>
+<path d="M424 113H486" stroke="#111318" stroke-width="2"/>
+<rect x="486" y="86" width="180" height="54" rx="8" fill="#fff" stroke="#1f7a4d" stroke-width="2"/>
+<text x="576" y="108" text-anchor="middle" font-weight="600">executor timeout</text>
+<text x="576" y="126" text-anchor="middle" fill="#1f7a4d">at 5 min, next task runs</text>
+<path d="M334 140V190H576V140" fill="none" stroke="#1f7a4d" stroke-width="2"/>
+<text x="350" y="220" fill="#1f7a4d">one stuck task no longer blocks the chain</text>
+</svg>
