@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#20242b">
+<rect width="760" height="330" rx="4" fill="#fff" stroke="#d8dce2"/>
+<path d="M380 20V310" stroke="#d8dce2"/>
+<text x="28" y="38" font-size="13" font-weight="700">REGULAR JOB</text>
+<text x="404" y="38" font-size="13" font-weight="700">SUPERVISOR JOB</text>
+<text x="28" y="80" font-size="14">Job</text>
+<text x="404" y="80" font-size="14">SupervisorJob</text>
+<text x="28" y="122" font-size="13">├── conversation monitor</text>
+<text x="28" y="146" font-size="13" fill="#a33f38">│   throws exception</text>
+<text x="28" y="184" font-size="13" fill="#a33f38">├── customer online  cancelled</text>
+<text x="28" y="222" font-size="13" fill="#a33f38">└── rebalance         cancelled</text>
+<text x="404" y="122" font-size="13">├── conversation monitor</text>
+<text x="404" y="146" font-size="13" fill="#a33f38">│   throws exception</text>
+<text x="404" y="184" font-size="13" fill="#426d4b">├── customer online  continues</text>
+<text x="404" y="222" font-size="13" fill="#426d4b">└── rebalance         continues</text>
+<path d="M28 260H350M404 260H730" stroke="#d8dce2"/>
+<text x="28" y="286" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#596474">One child failure cancels the siblings.</text>
+<text x="404" y="286" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#596474">Other children keep running.</text>
+</svg>
