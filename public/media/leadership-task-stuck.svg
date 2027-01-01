@@ -1,18 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 270" width="700" height="270" font-family="ui-monospace,Menlo,monospace" font-size="14" fill="#111318">
-<rect width="700" height="270" rx="10" fill="#fff" stroke="#e6e7ea"/>
-<text x="24" y="32" font-weight="600">One task in the logs</text>
-<path d="M56 104H644" stroke="#9a9da5" stroke-width="2"/>
-<circle cx="96" cy="104" r="8" fill="#1f7a4d"/>
-<circle cx="268" cy="104" r="8" fill="#2b5fad"/>
-<circle cx="470" cy="104" r="8" fill="#b3261e"/>
-<text x="68" y="78" font-weight="600">task start</text>
-<text x="202" y="78">DB query</text>
-<text x="410" y="78">third-party call</text>
-<text x="68" y="142" fill="#5f6470">start</text>
-<text x="230" y="142" fill="#5f6470">then</text>
-<text x="430" y="142" fill="#5f6470">waiting</text>
-<path d="M470 104H610" stroke="#b3261e" stroke-width="2" stroke-dasharray="6 5"/>
-<text x="492" y="180" fill="#b3261e">10+ minutes later</text>
-<text x="492" y="204" fill="#b3261e">no task end</text>
-<text x="24" y="238" fill="#5f6470">The job is still waiting for the response.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#20242b">
+<rect width="760" height="220" rx="8" fill="#fff" stroke="#d8dce2"/>
+<text x="24" y="34" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700">Conversation Status Monitoring</text>
+<rect x="24" y="55" width="712" height="42" rx="4" fill="#f5f7f9"/><text x="40" y="82" font-size="14">TASK START  ConversationStatusMonitoring</text>
+<rect x="24" y="105" width="712" height="42" rx="4" fill="#fff8ed"/><text x="40" y="132" font-size="14">CALL PENDING  close customer conversations</text>
+<rect x="24" y="155" width="712" height="42" rx="4" fill="#fcf1f0"/><text x="40" y="182" font-size="14" fill="#9b342d">10+ minutes later  no TASK END entry</text>
 </svg>

@@ -193,6 +193,12 @@ figure {
   margin: 2rem auto;
 }
 
+figure.code-sample pre {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
 figure img {
   margin: 0 auto;
 }
